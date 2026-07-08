@@ -191,6 +191,10 @@
 /* ============================== RESPONSIVE ============================== */
 
 @media (max-width: 700px) {
+  .program-day {
+    width: 90vw;
+  }
+   
   .programm-hero {
     height: 34vh;
   }
