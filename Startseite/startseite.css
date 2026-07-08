@@ -1,0 +1,804 @@
+/* ==============================================================
+   LANGGRÜN — startseite.css (Editorial, organisch)
+   Nutzt die Variablen aus langgrün.css. Die Reveal-Animationen
+   selbst (Keyframes, .reveal/.is-visible/.revealed) stecken in der
+   gemeinsam genutzten reveal.css – diese Seite muss reveal.css und
+   reveal.js zusätzlich einbinden, damit sie greifen.
+   ============================================================== */
+
+
+/* ============================== HERO SECTION ============================== */
+
+.hero {
+  width: 100%;
+  height: 81.5vh;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+
+  position: relative;
+  overflow: hidden;
+
+  transition: background-image 1s ease-in-out;
+}
+
+.hero-slider {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  transition: transform 1s ease;
+  will-change: transform;
+}
+
+.slide {
+  min-width: 100%;
+  height: 100%;
+  flex-shrink: 0;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@keyframes slideSteps {
+  0%   { transform: translateX(0); }
+  20%  { transform: translateX(0); }
+  25%  { transform: translateX(-100%); }
+  45%  { transform: translateX(-100%); }
+  50%  { transform: translateX(-200%); }
+  70%  { transform: translateX(-200%); }
+  75%  { transform: translateX(-300%); }
+  95%  { transform: translateX(-300%); }
+  100% { transform: translateX(0); }
+}
+
+.hero-overlay {
+  position: absolute;
+  right: 2rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44%;
+
+  background: rgba(0, 0, 0, 0.32);
+  backdrop-filter: blur(8px);
+  padding: 3rem;
+  border-radius: var(--border-radius-organic);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1.5rem;
+  transition: background 0.5s ease;
+}
+
+.hero:hover .hero-overlay {
+  background: rgba(0, 0, 0, 0.46);
+}
+
+.hero-overlay h1 {
+  font-size: var(--huge-text);
+  font-weight: 500;
+  color: white;
+}
+
+.hero-overlay p {
+  font-size: var(--medium-text);
+  color: rgba(255, 255, 255, 0.9);
+  max-width: 90%;
+  line-height: 1.5;
+}
+
+.hero-btn {
+  width: fit-content;
+}
+
+
+/* ============================== EREIGNISSE ============================== */
+
+.events-section {
+  padding: 90px 3vw 70px;
+  background-color: var(--color-bg);
+  text-align: center;
+}
+
+.events-section h2 {
+  font-size: var(--huge-text);
+  font-weight: 500;
+  color: var(--color-text);
+  margin-bottom: 3rem;
+}
+
+.events-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.event-card {
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-organic);
+  padding: 2.25rem 2rem;
+  width: 270px;
+  text-align: center;
+  transition: transform 0.4s cubic-bezier(0.25, 0.7, 0.35, 1),
+              box-shadow 0.4s ease, border-color 0.4s ease;
+  cursor: pointer;
+}
+
+.event-card:nth-child(even) {
+  border-radius: 12px 30px 12px 30px;
+}
+
+.event-card:hover {
+  transform: translateY(-8px) !important;
+  box-shadow: 0 16px 32px var(--box-shadow-event-card-hover);
+  border-color: var(--color-green);
+}
+
+.event-card i {
+  font-size: 2rem;
+  color: var(--color-green);
+  margin-bottom: 1.1rem;
+  display: block;
+}
+
+.event-card h3 {
+  font-size: var(--medium-text);
+  font-weight: 500;
+  font-family: var(--font-display);
+  color: var(--color-text);
+  margin-bottom: 0.6rem;
+}
+
+.event-card p {
+  font-size: var(--small-text);
+  color: var(--color-text-soft);
+  opacity: 1;
+  margin-bottom: 1.1rem;
+  line-height: 1.5;
+}
+
+.event-date {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-brown);
+}
+
+.event-card.special { border: 1px solid var(--color-border); }
+.event-card.special i { color: var(--color-special); }
+.event-date.special { color: var(--color-special); }
+.event-card.special:hover { border-color: var(--color-special); }
+
+
+/* ============================== STATISTIKEN ============================== */
+
+.stats-section {
+  padding: 60px 3vw 90px;
+  background-color: var(--color-bg);
+  text-align: center;
+}
+
+.stats-section h2 {
+  margin-bottom: 3rem;
+  font-size: var(--huge-text);
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.stats-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.stat-card {
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-organic);
+  padding: 2.25rem 1.75rem;
+  min-width: 190px;
+  flex: 1;
+  max-width: 240px;
+  transition: transform 0.4s cubic-bezier(0.25, 0.7, 0.35, 1),
+              box-shadow 0.4s ease, border-color 0.4s ease;
+  cursor: pointer;
+}
+
+.stat-card:nth-child(even) {
+  border-radius: 12px 30px 12px 30px;
+}
+
+.stat-card:hover {
+  transform: translateY(-8px) !important;
+  box-shadow: 0 16px 32px var(--box-shadow-event-card-hover);
+  border-color: var(--color-green);
+}
+
+.stat-card i {
+  font-size: 2rem;
+  color: var(--color-green);
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.stat-number {
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  font-weight: 500;
+  color: var(--color-text);
+  display: block;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: var(--color-text-soft);
+  margin-top: 0.5rem;
+}
+
+.stat-card.special i { color: var(--color-special); }
+.stat-card.special:hover { border-color: var(--color-special); }
+
+/* ============================== INFO SECTION ============================== */
+
+.info-section {
+  width: 100%;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 4.5rem 10%;
+  gap: 4rem;
+}
+
+/* Das HTML hat für alle drei Sektionen dieselbe Reihenfolge
+   (Text, dann Bild) – die optische Spiegelung übernimmt hier CSS. */
+.info-section.reverse {
+  flex-direction: row-reverse;
+}
+
+.info-text {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+}
+
+.info-text h2 {
+  font-size: var(--huge-text);
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.info-text p {
+  font-size: var(--medium-text);
+  line-height: 1.6;
+  color: var(--color-text-soft);
+}
+
+.info-image {
+  width: 45%;
+  height: 350px;
+  border-radius: var(--border-radius-organic);
+  box-shadow: 0 18px 40px var(--box-shadow-info);
+  transition: transform 0.6s ease, box-shadow 0.6s ease, border-radius 0.6s ease;
+  overflow: hidden;
+}
+
+.info-section.reverse .info-image {
+  border-radius: 12px 30px 12px 30px;
+}
+
+.info-section:hover .info-image {
+  transform: scale(1.03) rotate(1deg) !important;
+  box-shadow: 0 24px 50px var(--box-shadow-info-hover);
+}
+
+/* ============================== SPONSOREN ============================== */
+
+#sponsorsDiv {
+  background-color: var(--color-bg);
+  width: 100vw;
+  padding-bottom: 3rem;
+  overflow: hidden;
+}
+
+#sponsorsDiv h1 {
+  font-size: var(--huge-text);
+  font-weight: 500;
+  color: var(--color-text);
+  text-align: center;
+  padding: 4rem 0 2rem 0;
+}
+
+.sponsors-animation {
+  display: flex;
+  align-items: center;
+  padding: 2.5rem 0;
+}
+
+#sponsorsDiv .animationGroups {
+  display: flex;
+  gap: 4rem;
+  animation: spinSponsors 40s linear infinite;
+}
+
+#sponsorsDiv .animationCards {
+  flex: 0 0 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  filter: grayscale(100%) opacity(0.55);
+}
+
+#sponsorsDiv .animationCards:hover {
+  filter: grayscale(0%) opacity(1);
+  transform: scale(1.08);
+}
+
+.sponsorsLogo {
+  width: 180px;
+  height: 110px;
+  margin-bottom: 1rem;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+#sponsorsDiv p {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text-soft);
+}
+
+/* ============================== BEWERTUNGEN ============================== */
+
+#opinionsDiv {
+  background-color: var(--color-bg);
+  width: 100vw;
+  padding-bottom: 5rem;
+  overflow: hidden;
+}
+
+#opinionsDiv h1 {
+  font-size: var(--huge-text);
+  font-weight: 500;
+  color: var(--color-text);
+  text-align: center;
+  padding: 4rem 0 3rem 0;
+}
+
+.opinions-animation {
+  display: flex;
+  padding: 1rem 0;
+}
+
+#opinionsDiv .animationGroups {
+  display: flex;
+  gap: 2.25rem;
+  animation: spinOpinions 60s linear infinite;
+  margin-left: 2.25rem;
+}
+
+#opinionsDiv .animationCards {
+  flex: 0 0 340px;
+  background: transparent;
+  border: 1px solid var(--color-border);
+  padding: 2.25rem;
+  border-radius: var(--border-radius-organic);
+  text-align: left;
+  transition: transform 0.4s ease, border-color 0.4s ease;
+}
+
+#opinionsDiv .animationCards:nth-child(even) {
+  border-radius: 12px 30px 12px 30px;
+}
+
+#opinionsDiv .animationCards:hover {
+  transform: translateY(-8px) scale(1.01);
+  border-color: var(--color-green);
+}
+
+#opinionsDiv p {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-style: italic;
+  line-height: 1.6;
+  color: var(--color-text);
+  margin-bottom: 1.4rem;
+}
+
+#opinionsDiv h2 {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-brown);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+
+@keyframes spinSponsors {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes spinOpinions {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.logo3 {
+  background: url(Amazon_logo.svg.png) no-repeat center;
+  background-size: contain;
+}
+
+.sponsors-animation,
+.opinions-animation {
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 15%,
+    black 85%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 15%,
+    black 85%,
+    transparent
+  );
+}
+
+/* ============================== NEUIGKEITEN ============================== */
+.news-section {
+  padding: 5rem 3vw;
+  background-color: var(--color-bg);
+  text-align: center;
+}
+
+.news-section h2 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--huge-text);
+  color: var(--color-text);
+  margin-bottom: 3rem;
+}
+
+.news-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.news-card {
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-organic);
+  padding: 2.25rem 2rem;
+  width: 300px;
+  text-align: left;
+  display: flex; /* Sorgt dafür, dass die Links immer unten stehen */
+  flex-direction: column;
+  transition: transform 0.4s cubic-bezier(0.25, 0.7, 0.35, 1),
+              box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.news-card:nth-child(even) {
+  border-radius: 12px 30px 12px 30px;
+}
+
+.news-card:hover {
+  transform: translateY(-8px) !important;
+  box-shadow: 0 16px 32px var(--box-shadow-event-card-hover);
+  border-color: var(--color-green);
+}
+
+/* NEU: Header-Bereich für Tag und Datum */
+.news-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.news-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-green);
+  background: rgba(82, 140, 82, 0.1);
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+}
+
+/* NEU: Styling für das Datum */
+.news-date {
+  font-size: 0.8rem;
+  color: var(--color-text-soft);
+  font-weight: 500;
+}
+
+.whitemode .news-tag {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.news-card h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--medium-text);
+  color: var(--color-text);
+  margin-bottom: 0.6rem;
+}
+
+.news-card p {
+  font-size: var(--small-text);
+  color: var(--color-text-soft);
+  line-height: 1.5;
+  margin-bottom: 1.25rem;
+  flex-grow: 1; /* Schiebt die Links nach unten, falls Text unterschiedlich lang ist */
+}
+
+.news-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-brown);
+  text-decoration: none;
+  transition: gap 0.25s ease, color 0.25s ease;
+  margin: 0 0 5px 0;
+}
+
+.news-link:hover {
+  gap: 0.75rem;
+  color: var(--color-green); /* Kleiner visueller Bonus beim Hover */
+}
+
+/* NEU: Falls mehrere Links (wie bei Social Media) nebeneinander stehen */
+.news-card .social-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ============================== KARTE ============================== */
+
+.map-section {
+  padding: 4rem 3vw 5rem;
+  background-color: var(--color-bg);
+  text-align: center;
+}
+
+.map-section h2 {
+  font-size: var(--huge-text);
+  font-weight: 500;
+  color: var(--color-text);
+  margin-bottom: 2rem;
+}
+
+.map-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  border-radius: var(--border-radius-organic);
+  overflow: hidden;
+  box-shadow: 0 14px 34px var(--box-shadow-info);
+}
+
+.map-container iframe {
+  display: block;
+}
+
+/* ============================== BILDER ============================== */
+
+#first-image {
+  background: url("../Bilder/Luftbild_Langgrün.jpg") center/cover no-repeat;
+}
+#second-image {
+  background: url("../Bilder/Posaunenchor.jpg") center/cover no-repeat;
+}
+#third-image {
+  background: url("../Bilder/Badreinigung.jpg") center/cover no-repeat;
+}
+
+/* ============================== COOKIE-MODAL ============================== */
+
+.cookie-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(6px);
+
+  display: none;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999;
+}
+
+.cookie-box {
+  background: var(--color-bg);
+  color: var(--color-text);
+
+  padding: 2.25rem;
+  border-radius: var(--border-radius-organic);
+
+  max-width: 480px;
+  text-align: center;
+
+  box-shadow: 0 20px 45px var(--box-shadow-info-hover);
+  border: 1px solid var(--color-border);
+}
+
+.cookie-box h2 {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.cookie-box p {
+  color: var(--color-text-soft);
+  line-height: 1.5;
+}
+
+.cookie-buttons {
+  margin-top: 1.75rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.cookie-buttons button {
+  padding: 0.7rem 1.6rem;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.25s ease;
+}
+
+.cookie-buttons button:hover {
+  transform: translateY(-2px);
+}
+
+#accept-cookies {
+  background: var(--color-green);
+  color: white;
+}
+
+#decline-cookies {
+  background: transparent;
+  border: 1px solid var(--color-text-soft);
+  color: var(--color-text);
+}
+
+/* ============================== RESPONSIVE ============================== */
+
+@media (max-width: 900px) {
+  .hero-overlay {
+    width: 88%;
+    right: 6%;
+  }
+
+  .info-section,
+  .info-section.reverse {
+    flex-direction: column;
+    padding: 3rem 6%;
+  }
+
+  .info-text,
+  .info-image {
+    width: 100%;
+  }
+
+  .info-image {
+    height: 280px;
+  }
+}
+
+/* iPad-Bereich: Karten dürfen enger stehen, bleiben aber mehrspaltig */
+@media (max-width: 1024px) and (min-width: 701px) {
+  .events-container,
+  .stats-container,
+  .news-container {
+    gap: 1.25rem;
+  }
+
+  .event-card,
+  .news-card {
+    width: 260px;
+  }
+}
+
+@media (max-width: 700px) {
+  .hero {
+    height: 70vh;
+  }
+
+  .hero-overlay {
+    padding: 2.25rem;
+    gap: 1.1rem;
+  }
+
+  .events-section,
+  .stats-section,
+  .news-section {
+    padding: 60px 5vw 50px;
+  }
+
+  .event-card,
+  .stat-card,
+  .news-card {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .info-image {
+    height: 240px;
+  }
+
+  .map-container iframe {
+    height: 320px;
+  }
+
+  #sponsorsDiv .animationCards {
+    flex: 0 0 220px;
+  }
+
+  .sponsorsLogo {
+    width: 150px;
+    height: 90px;
+  }
+
+  #opinionsDiv .animationCards {
+    flex: 0 0 280px;
+    padding: 1.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 60vh;
+  }
+
+  .hero-overlay h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero-overlay p {
+    font-size: 1rem;
+  }
+
+  .news-card,
+  .event-card,
+  .stat-card {
+    padding: 1.75rem 1.5rem;
+  }
+
+  .cookie-box {
+    padding: 1.5rem;
+  }
+
+  .cookie-buttons {
+    flex-direction: column;
+  }
+
+  .cookie-buttons button {
+    width: 100%;
+  }
+}

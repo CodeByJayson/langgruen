@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta name="author" content="Jayson Fischer">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Webseite des Dorfes Langgrün in Thüringen">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="langgrün.css" rel="stylesheet">
+    <link href="Startseite/startseite.css" rel="stylesheet">
+    <link href="reveal.css" rel="stylesheet">
+    <script src="darkmode.js" type="text/javascript" defer></script>
+    <script src="Startseite/slider.js" type="text/javascript" defer></script>
+    <script src="Startseite/cookies.js" type="text/javascript" defer></script>
+    <script src="reveal.js" type="text/javascript" defer></script>
+
+    <title>Langgrün - kleines Dorf in Thüringen</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="header-top">
+
+        <!-- Box 1: Logo + Überschrift -->
+        <div class="logo-title-container">
+          <div class="logo"></div>
+          <h1 class="site-title">Langgrün</h1>
+        </div>
+
+        <!-- Box 2: Intro-Text -->
+        <div class="intro-container">
+          <strong>Jahrfeier 2027</strong><br>
+          Gemeinsam feiern wir Geschichte, Gemeinschaft und Zukunft unseres Dorfes.
+        </div>
+
+
+        <!-- Countdown -->
+        <div class="countdown-container">
+          <span class="countdown-label">Jahrfeier - Countdown</span>
+          <span class="countdown-time">000 Tage · 00:00:00</span>
+        </div>
+
+        <!-- Weather -->
+        <div class="weather-container">
+          <div class="weather-icon" id="weather-icon">☁️</div>
+
+          <div class="weather-info">
+            <span class="weather-temp" id="weather-temp">-- °C</span>
+            <span class="weather-desc" id="weather-desc">lädt…</span>
+          </div>
+        </div>
+
+        <!-- Theme Switch -->
+        <div class="theme-container">
+          <button id="theme-switch">
+            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Z"/></svg>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Navigation -->
+      <nav>
+        <ul>
+          <li><a href="index.html">Start</a></li>
+          <li><a href="Geschichte/geschichte.html">Geschichte</a></li>
+          <li><a href="Programm/programm.html">Jahrfeier - Programm & Dokumente</a></li>
+          <li><a href="Vereine/vereine.html">Vereine</a></li>
+          <li><a href="Freizeit/freizeit.html">Freizeit</a></li>
+          <li><a href="Galerie/galerie.html">Galerie</a></li>
+          <li><a href="Sponsoren/sponsoren.html">Sponsoren</a></li>
+          <li><a href="Kontakt/kontakt.html">Kontakt</a></li>
+        </ul>
+
+        <div class="font-size-controls">
+          <div id="font-buttons">
+            <button data-size="small">A-</button>
+            <button data-size="medium">A</button>
+            <button data-size="large">A+</button>
+          </div>
+
+          <button id="theme-switch-mobile">
+            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Z"/></svg>
+          </button>
+        </div>
+      </nav>
+
+    </header>
+    <!--Ende des Headers-->
+
+    <section class="hero">
+      <div class="hero-slider" id="heroSlider">
+        <div class="slide" style="background-image: url('Bilder/Luftbild_Langgrün.jpg')"></div>
+        <div class="slide" style="background-image: url('Bilder/ortseingang.jpeg')"></div>
+        <div class="slide" style="background-image: url('Bilder/kindergarten.jpeg')"></div>
+        <div class="slide" style="background-image: url('Bilder/panorama.jpeg')"></div>
+        <div class="slide" style="background-image: url('Bilder/markt_2.jpg')"></div>
+        <div class="slide" style="background-image: url('Bilder/sonnenuntergang_2.jpeg')"></div>
+
+        <div class="slide" style="background-image: url('Bilder/Luftbild_Langgrün.jpg')"></div>
+      </div>
+
+      <div class="hero-overlay">
+        <h1>Willkommen in Langgrün</h1>
+        <p>Ein kleines Dorf mit großer Geschichte – und einer anstehenden Jahrfeier 2027.</p>
+        <a href="Programm/programm.html" class="hero-btn">Mehr erfahren</a>
+      </div>
+    </section>
+
+
+
+
+<section class="news-section">
+  <h2>Neuigkeiten</h2>
+
+  <div class="news-container">
+
+    <div class="news-card">
+      <div class="news-header">
+        <span class="news-tag">Highlight</span>
+        <span class="news-date">08. Juli 2026</span>
+      </div>
+      <h3>Neuer Spielplatz eröffnet!</h3>
+      <p>Es darf getobt werden: Unser neuer Spielplatz ist fertiggestellt und wartet auf alle kleinen und großen Abenteurer.</p>
+      <a href="Freizeit/freizeit.html" class="news-link">
+        <i class="fas fa-images"></i> Zu den Bildern
+      </a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-header">
+        <span class="news-tag">Download</span>
+        <span class="news-date">01. Juli 2026</span>
+      </div>
+      <h3>Der neue Flyer ist da</h3>
+      <p>Frisch gedruckt und ab sofort digital verfügbar: Holt euch den aktuellen Flyer mit allen wichtigen Infos rund um Langgrün.</p>
+      <a href="downloads/flyer_aktuell.pdf" download class="news-link">
+        <i class="fas fa-file-pdf"></i> PDF herunterladen
+      </a>
+    </div>
+
+    <div class="news-card">
+      <div class="news-header">
+        <span class="news-tag">Social Media</span>
+        <span class="news-date">Immer aktuell</span>
+      </div>
+      <h3>Langgrün im Netz</h3>
+      <p>Verpasse keine Updates mehr! Folge unseren offiziellen Social-Media-Profilen für aktuelle Einblicke und Neuigkeiten aus dem Dorf.</p>
+      <a href="https://www.instagram.com/langgruen_1302_/" class="news-link" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+      <a href="https://www.facebook.com/people/Langgr%C3%BCn/100064831565389/?sk=photos" class="news-link" target="_blank"><i class="fab fa-facebook"></i> Facebook</a>
+      <a href="https://whatsapp.com/channel/0029VadrF5NI7Be8ImjhzA34" class="news-link" target="_blank"><i class="fab fa-whatsapp"></i> Whatsapp</a>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+    <section class="events-section">
+    <h2 class="transition">Bevorstehende Ereignisse</h2>
+
+    <div class="events-container">
+
+        <div class="event-card">
+            <i class="fas fa-music"></i>
+            <h3>Kerbe</h3>
+            <p>Ein Wochenende voller Musik und Tradition, wie beispielsweise das "Eintanzen der Jugend".</p>
+            <span class="event-date">17. Oktober</span>
+        </div>
+
+        <div class="event-card">
+            <i class="fa-solid fa-gift"></i>
+            <h3>Weihnachtsmarkt</h3>
+            <p>Der Jahrmarkt für die Winterzeit – mit festlicher Atmosphäre und saisonalen Spezialitäten.</p>
+            <span class="event-date">1. Advent</span>
+        </div>
+
+        <div class="event-card">
+            <i class="fa-solid fa-book-bible"></i>
+            <h3>Heiligabend</h3>
+            <p>Feiern Sie Heiligabend gemeinsam bei einem festlichen Gottesdienst mit liebevoll gestaltetem Krippenspiel.</p>
+            <span class="event-date">24. Dezember</span>
+        </div>
+
+        <div class="event-card special">
+            <i class="fa-solid fa-basket-shopping"></i>
+            <h3>Jahrmarkt</h3>
+            <p>Wie jedes Jahr ein Erlebnis wert - mit vielen Händler aus unterschiedlichen Regionen.</p>
+            <span class="event-date special">Sonntag nach Ostern</span>
+        </div>
+
+        <div class="event-card">
+            <i class="fas fa-fire"></i>
+            <h3>Maifeuer</h3>
+            <p>Gemeinsam das Maifeuer entfachen und einen gemütlichen Abend am Lagerfeuer verbringen.</p>
+            <span class="event-date">30. April</span>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+    <section class="stats-section">
+    <h2 class="transition">Langgrün auf einen Blick</h2>
+    <div class="stats-container">
+        <div class="stat-card">
+            <i class="fas fa-users"></i>
+            <span class="stat-number">~212</span>
+            <p class="stat-label">Einwohner</p>
+        </div>
+        <div class="stat-card">
+            <i class="fas fa-mountain"></i>
+            <span class="stat-number">~541 m</span>
+            <p class="stat-label">Höhe über NN</p>
+        </div>
+        <div class="stat-card">
+            <i class="fas fa-birthday-cake"></i>
+            <span class="stat-number">2027</span>
+            <p class="stat-label">Große Jahrfeier</p>
+        </div>
+        <div class="stat-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <span class="stat-number">Ost-Thüringen</span>
+            <p class="stat-label">Lage</p>
+        </div>
+        <div class="stat-card special">
+            <i class="fas fa-award"></i>
+            <span class="stat-number">Jahrmarkt</span>
+            <p class="stat-label">Hauptveranstaltung</p>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+    <section class="info-section">
+      <div class="info-text">
+        <h2>Unsere Geschichte</h2>
+          <p>
+            Langgrün blickt auf eine lange Tradition zurück – geprägt von Gemeinschaft,
+            Natur und einem Zusammenhalt. Erfahre mehr über die Entwicklung
+            unseres Dorfes und die Menschen, die es geprägt haben.
+          </p>
+        <a href="Geschichte/geschichte.html" class="info-btn">Zur Geschichte</a>
+      </div>
+
+      <div class="info-image" id="first-image"></div>
+    </section>
+
+
+
+    <section class="info-section reverse">
+      <div class="info-text">
+        <h2>Unsere Vereine</h2>
+        <p>
+          Ob Feuerwehr- & Kulturverein, Posaunenchor oder Wanderbären – unsere Vereine / Gruppen sind das Herz
+          des Dorflebens. Sie bringen Menschen zusammen und halten Traditionen lebendig.
+        </p>
+        <a href="Vereine/vereine.html" class="info-btn">Zu den Vereinen</a>
+      </div>
+
+      <div class="info-image" id="second-image"></div>
+    </section>
+
+
+    <section class="info-section">
+  <div class="info-text">
+    <h2>Unsere Freizeit</h2>
+    <p>
+      Spielplatz, Kirche und Feuerlöschteich – im Dorf gibt es viele
+      Orte zum Verweilen, Toben und Abkühlen. Entdecke, wo sich
+      Langgrün in der Freizeit trifft.
+    </p>
+    <a href="Freizeit/freizeit.html" class="info-btn">Zur Freizeit</a>
+  </div>
+
+  <div class="info-image" id="third-image"></div>
+</section>
+
+
+
+
+
+
+    <div id="sponsorsDiv">
+    <h1 class="transition">Unsere Sponsoren</h1>
+    <div class="animation sponsors-animation transition">
+        <div class="animationGroups">
+            <div class="animationCards">
+                <div class="sponsorsLogo logo1"></div>
+                <p>Firma 1</p>
+            </div>
+            <div class="animationCards">
+                <div class="sponsorsLogo logo2"></div>
+                <p>Firma 2</p>
+            </div>
+            <div class="animationCards">
+                <div class="sponsorsLogo logo3"></div>
+                <p>Amazon.com, Inc.</p>
+            </div>
+            <div class="animationCards">
+                <div class="sponsorsLogo logo4"></div>
+                <p>Firma 4</p>
+            </div>
+            <div class="animationCards">
+                <div class="sponsorsLogo logo5"></div>
+                <p>Firma 5</p>
+            </div>
+        </div>
+
+        <div class="animationGroups" aria-hidden="true">
+            <div class="animationCards">
+                <div class="sponsorsLogo logo1"></div>
+                <p>Firma 1</p>
+            </div>
+            <div class="animationCards">
+                <div class="sponsorsLogo logo2"></div>
+                <p>Firma 2</p>
+            </div>
+            <div class="animationCards">
+                <div class="sponsorsLogo logo3"></div>
+                <p>Amazon.com, Inc.</p>
+            </div>
+            <div class="animationCards">
+                <div class="sponsorsLogo logo4"></div>
+                <p>Firma 4</p>
+            </div>
+            <div class="animationCards">
+                <div class="sponsorsLogo logo5"></div>
+                <p>Firma 5</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+    <div id="opinionsDiv">
+    <h1 class="transition">Was unsere Gäste sagen</h1>
+    <div class="animation opinions-animation transition">
+        <div class="animationGroups">
+            <div class="animationCards">
+                <p>"Wir freuen uns schon riesig auf die Jahrfeier!"</p>
+                <h2>- Familie Einstein</h2>
+            </div>
+            <div class="animationCards">
+                <p>"Wenn die Kerbe so wird wie angekündigt, wird das ein Highlight."</p>
+                <h2>- Günter J.</h2>
+            </div>
+            <div class="animationCards">
+                <p>"Man merkt, wie viel vorbereitet wird."</p>
+                <h2>- Michael S.</h2>
+            </div>
+            <div class="animationCards">
+                <p>"Die Kinder können den Festumzug kaum erwarten."</p>
+                <h2>- Familie Luther</h2>
+            </div>
+            <div class="animationCards">
+                <p>"Wir kommen extra aus der Umgebung angereist."</p>
+                <h2>- Otto & Johanna von Bismarck</h2>
+            </div>
+        </div>
+
+        <div class="animationGroups" aria-hidden="true">
+            <div class="animationCards">
+                <p>"Wir freuen uns schon riesig auf die Jahrfeier!"</p>
+                <h2>- Familie Einstein</h2>
+            </div>
+            <div class="animationCards">
+                <p>"Wenn die Kerbe so wird wie angekündigt, wird das ein Highlight."</p>
+                <h2>- Günter J.</h2>
+            </div>
+            <div class="animationCards">
+                <p>"Man merkt, wie viel vorbereitet wird."</p>
+                <h2>- Michael S.</h2>
+            </div>
+            <div class="animationCards">
+                <p>"Die Kinder können den Festumzug kaum erwarten."</p>
+                <h2>- Familie Luther</h2>
+            </div>
+            <div class="animationCards">
+                <p>"Wir kommen extra aus der Umgebung angereist."</p>
+                <h2>- Otto & Johanna von Bismarck</h2>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+<section class="map-section">
+    <h2 class="transition">So findest du uns</h2>
+    <div class="map-container">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10141.06644482084!2d11.8384999!3d50.4542!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a1240628c838c1%3A0xe1735d290c4264cc!2s07926%20Gefell-Langgr%C3%BCn!5e0!3m2!1sde!2sde!4v1700000000000!5m2!1sde!2sde" 
+            width="100%" 
+            height="450" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>
+
+
+
+
+
+
+  <!--Footer-->
+    <footer class="footer">
+    <div class="footer-content">
+      <p>© Langgrün 2026<br> <br>
+        Made with 💚, J. Fischer</p>
+
+      <div class="footer-links">
+        <a href="Rechtliches/rechtliches.html">Impressum</a>
+        <a href="Rechtliches/rechtliches.html">Datenschutz</a>
+        <a href="Kontakt/kontakt.html">Kontakt</a>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/people/Langgr%C3%BCn/100064831565389/?sk=photos" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.instagram.com/langgruen_1302_/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://whatsapp.com/channel/0029VadrF5NI7Be8ImjhzA34" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+
+      <div>
+        <p><strong>Bildnachweis:</strong> Die Fotos auf dieser Webseite stammen aus dem Privatbesitz der Einwohnerinnen und Einwohner unseres Dorfes. Ein herzliches Dankeschön an alle, die ihre privaten Aufnahmen für dieses Projekt zur Verfügung gestellt haben! Die Urheberrechte verbleiben bei den jeweiligen Eigentümern. Eine Weiterverwendung der Bilder durch Dritte ist nicht gestattet.</p>
+      </div>
+    </div>
+    </footer>
+
+
+
+<div id="cookie-modal" class="cookie-modal">
+  <div class="cookie-box">
+    <h2>Datenschutz</h2>
+    <p>
+      Diese Website verwendet externe Inhalte (z. B. Google Maps), die Daten an Drittanbieter übertragen können.
+    </p>
+
+    <div class="cookie-buttons">
+      <button id="accept-cookies">Akzeptieren</button>
+      <button id="decline-cookies">Ablehnen</button>
+    </div>
+  </div>
+</div>
+
+  </body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta name="author" content="Jayson Fischer">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Webseite des Dorfes Langgrün in Thüringen">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link href="../langgrün.css" rel="stylesheet">
+    <link href="../reveal.css" rel="stylesheet">
+    <link href="geschichte.css" rel="stylesheet">
+    <script src="../darkmode.js" type="text/javascript" defer></script>
+    <script src="../reveal.js" type="text/javascript" defer></script> 
+
+    <title>Langgrün - kleines Dorf in Thüringen</title>
+  </head>
+
+  <body>
+    <header>
+      <div class="header-top">
+
+        <div class="logo-title-container">
+          <div class="logo"></div>
+          <h1 class="site-title">Langgrün</h1>
+        </div>
+
+        <div class="intro-container">
+          <strong>Jahrfeier 2027</strong><br>
+          Gemeinsam feiern wir Geschichte, Gemeinschaft und Zukunft unseres Dorfes.
+        </div>
+
+        <div class="countdown-container">
+          <span class="countdown-label">Jahrfeier - Countdown</span>
+          <span class="countdown-time">000 Tage · 00:00:00</span>
+        </div>
+
+        <div class="weather-container">
+          <div class="weather-icon" id="weather-icon">☁️</div>
+
+          <div class="weather-info">
+            <span class="weather-temp" id="weather-temp">-- °C</span>
+            <span class="weather-desc" id="weather-desc">lädt…</span>
+          </div>
+        </div>
+
+        <div class="theme-container">
+          <button id="theme-switch">
+            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Z"/></svg>
+          </button>
+        </div>
+
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="../index.html">Start</a></li>
+          <li><a href="geschichte.html">Geschichte</a></li>
+          <li><a href="../Programm/programm.html">Jahrfeier - Programm & Dokumente</a></li>
+          <li><a href="../Vereine/vereine.html">Vereine</a></li>
+          <li><a href="../Freizeit/freizeit.html">Freizeit</a></li>
+          <li><a href="../Galerie/galerie.html">Galerie</a></li>
+          <li><a href="../Sponsoren/sponsoren.html">Sponsoren</a></li>
+          <li><a href="../Kontakt/kontakt.html">Kontakt</a></li>
+        </ul>
+
+        <div class="font-size-controls">
+          <div id="font-buttons">
+            <button data-size="small">A-</button>
+            <button data-size="medium">A</button>
+            <button data-size="large">A+</button>
+          </div>
+
+          <button id="theme-switch-mobile">
+            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M480-120q-150 0-255-105T120-480q0-150 105-255t255-105q14 0 27.5 1t26.5 3q-41 29-65.5 75.5T444-660q0 90 63 153t153 63q55 0 101-24.5t75-65.5q2 13 3 26.5t1 27.5q0 150-105 255T480-120Z"/></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px"><path d="M480-280q-83 0-141.5-58.5T280-480q0-83 58.5-141.5T480-680q83 0 141.5 58.5T680-480q0 83-58.5 141.5T480-280ZM200-440H40v-80h160v80Zm720 0H760v-80h160v80ZM440-760v-160h80v160h-80Zm0 720v-160h80v160h-80ZM256-650l-101-97 57-59 96 100-52 56Zm492 496-97-101 53-55 101 97-57 59Zm-98-550 97-101 59 57-100 96-56-52ZM154-212l101-97 55 53-97 101-59-57Z"/></svg>
+          </button>
+        </div>
+      </nav>
+
+    </header>
+    <!--Ende des Headers-->
+
+
+
+    <section class="history-hero">
+    <div class="history-hero-overlay">
+        <h1>Die Geschichte von Langgrün</h1>
+        <p>Ein Dorf, das über Generationen gewachsen ist – geprägt von Natur, Gemeinschaft und Tradition.</p>
+    </div>
+</section>
+
+
+<section class="history-intro">
+    <h2>Ein erster Blick zurück</h2>
+    <p>
+        Langgrün blickt auf eine lange und bewegte Vergangenheit zurück. 
+        Auch wenn viele Details erst im Rahmen der Jahrfeier 2027 präsentiert werden, 
+        lässt sich schon heute sagen: Unser Dorf hat sich über die Jahrhunderte 
+        stetig weiterentwickelt.
+    </p>
+</section>
+
+
+<section class="history-timeline">
+    <h2>Meilensteine unserer Dorfgeschichte</h2>
+
+    <div class="timeline-item">
+        <span class="timeline-year">Frühe Besiedlung</span>
+        <p>
+            Erste Hinweise auf menschliche Aktivitäten in der Region reichen weit zurück. 
+            Schon im Jahre 1302 wurde Langgrün erstmals als Niedergrün erwähnt. Die 
+            Umgebung bot gute Voraussetzungen für Landwirtschaft und Viehhaltung.
+        </p>
+    </div>
+
+    <div class="timeline-item">
+        <span class="timeline-year">Entstehung des Dorfes</span>
+        <p>
+            Langgrün entwickelte sich im Laufe der Jahrhunderte zu einer kleinen, 
+            aber beständigen Siedlung. 
+        </p>
+    </div>
+
+    <div class="timeline-item">
+        <span class="timeline-year">Gemeinschaft & Wandel</span>
+        <p>
+            Über die Jahre prägten Landwirtschaft, Handwerk und das Vereinsleben 
+            das soziale Miteinander. Viele Traditionen bestehen bis heute.
+        </p>
+    </div>
+
+    <div class="timeline-item">
+        <span class="timeline-year">Blick in die Zukunft</span>
+        <p>
+            Mit der Jahrfeier 2027 entsteht eine neue Gelegenheit, 
+            die Geschichte des Dorfes zu bewahren und gleichzeitig 
+            neue Kapitel aufzuschlagen.
+        </p>
+    </div>
+</section>
+
+
+<section class="history-callout">
+    <h2>Mehr zur Chronik</h2>
+    <p>
+        Die vollständige Dorfchronik wird im Rahmen der Jahrfeier vorgestellt.  
+        Freu dich auf spannende Einblicke, historische Dokumente und persönliche Geschichten.
+    </p>
+</section>
+
+
+
+
+    <!--Footer-->
+    <footer class="footer">
+    <div class="footer-content">
+      <p>© Langgrün 2026<br> <br>
+        Made with 💚, J. Fischer</p>
+
+      <div class="footer-links">
+        <a href="../Rechtliches/rechtliches.html">Impressum</a>
+        <a href="../Rechtliches/rechtliches.html">Datenschutz</a>
+        <a href="../Kontakt/kontakt.html">Kontakt</a>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/people/Langgr%C3%BCn/100064831565389/?sk=photos" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.instagram.com/langgruen_1302_/" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://whatsapp.com/channel/0029VadrF5NI7Be8ImjhzA34" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+
+      <div>
+        <p><strong>Bildnachweis:</strong> Die Fotos auf dieser Webseite stammen aus dem Privatbesitz der Einwohnerinnen und Einwohner unseres Dorfes. Ein herzliches Dankeschön an alle, die ihre privaten Aufnahmen für dieses Projekt zur Verfügung gestellt haben! Die Urheberrechte verbleiben bei den jeweiligen Eigentümern. Eine Weiterverwendung der Bilder durch Dritte ist nicht gestattet.</p>
+      </div>
+    </div>
+    </footer>
+
+
+  </body>
+</html>
